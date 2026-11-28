@@ -63,7 +63,7 @@
             "id": 284944501,
             "language": "Python",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-27T14:31:39Z",
+            "last_commit": "2026-11-28T15:21:39Z",
             "open_issues": 14,
             "owner": "osism",
             "repo": "ansible-collection-services",
@@ -97,7 +97,7 @@
             "open_issues": 19,
             "owner": "netbox-community",
             "repo": "netbox-docker",
-            "stars": 2835,
+            "stars": 2834,
             "topics": [
               "docker",
               "docker-compose",
@@ -121,11 +121,11 @@
             "id": 197973341,
             "language": "Mustache",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-27T11:01:42Z",
+            "last_commit": "2026-11-27T22:43:27Z",
             "open_issues": 10,
             "owner": "netbox-community",
             "repo": "netbox-chart",
-            "stars": 364,
+            "stars": 363,
             "topics": [
               "dcim",
               "helm",
@@ -155,7 +155,7 @@
             "language": "Python",
             "license": "CC0-1.0",
             "last_commit": "2026-11-27T14:32:13Z",
-            "open_issues": 102,
+            "open_issues": 103,
             "owner": "netbox-community",
             "repo": "devicetype-library",
             "stars": 1660,
@@ -407,7 +407,7 @@
             "open_issues": 29,
             "owner": "TheNetworkGuy",
             "repo": "netbox-zabbix-sync",
-            "stars": 235,
+            "stars": 236,
             "topics": [
               "netbox",
               "zabbix"
@@ -734,10 +734,10 @@
                 "language": "Python",
                 "license": "Apache-2.0",
                 "last_commit": "2026-11-27T13:36:30Z",
-                "open_issues": 274,
+                "open_issues": 275,
                 "owner": "netbox-community",
                 "repo": "netbox",
-                "stars": 21958,
+                "stars": 21963,
                 "topics": [
                   "cabling",
                   "dcim",
@@ -762,7 +762,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-27T21:39:05.497Z",
+    "last_updated": "2026-11-28T20:35:43.651Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of awesome NetBox resources",
