@@ -121,7 +121,7 @@
             "id": 197973341,
             "language": "Mustache",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-27T22:43:27Z",
+            "last_commit": "2026-11-29T19:13:36Z",
             "open_issues": 10,
             "owner": "netbox-community",
             "repo": "netbox-chart",
@@ -154,11 +154,11 @@
             "id": 210910084,
             "language": "Python",
             "license": "CC0-1.0",
-            "last_commit": "2026-11-27T14:32:13Z",
-            "open_issues": 103,
+            "last_commit": "2026-11-28T21:00:34Z",
+            "open_issues": 136,
             "owner": "netbox-community",
             "repo": "devicetype-library",
-            "stars": 1660,
+            "stars": 1661,
             "topics": [
               "hacktoberfest",
               "netbox"
@@ -554,7 +554,7 @@
             "language": "Ruby",
             "license": "MIT",
             "last_commit": "2026-07-08T12:38:06Z",
-            "open_issues": 9,
+            "open_issues": 8,
             "owner": "ninech",
             "repo": "netbox-client-ruby",
             "stars": 27,
@@ -733,11 +733,11 @@
                 "id": 52796596,
                 "language": "Python",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-27T13:36:30Z",
-                "open_issues": 275,
+                "last_commit": "2026-11-29T20:21:12Z",
+                "open_issues": 280,
                 "owner": "netbox-community",
                 "repo": "netbox",
-                "stars": 21963,
+                "stars": 21972,
                 "topics": [
                   "cabling",
                   "dcim",
@@ -762,7 +762,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T20:35:43.651Z",
+    "last_updated": "2026-11-29T20:55:25.544Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of awesome NetBox resources",
@@ -774,7 +774,7 @@
       "open_issues": 8,
       "owner": "netbox-community",
       "repo": "awesome-netbox",
-      "stars": 364,
+      "stars": 365,
       "topics": [
         "awesome",
         "awesome-list"

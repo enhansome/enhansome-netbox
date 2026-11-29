@@ -18,7 +18,7 @@ A curated list of awesome resources related to NetBox!
 
 <!-- description -->
 
-[NetBox](https://github.com/netbox-community/netbox) ⭐ 21,963 | 🐛 275 | 🌐 Python | 📅 2026-11-27 is an infrastructure resource modeling (IRM) tool providing the ideal <strong>"source of truth"</strong> to power network automation.
+[NetBox](https://github.com/netbox-community/netbox) ⭐ 21,972 | 🐛 280 | 🌐 Python | 📅 2026-11-29 is an infrastructure resource modeling (IRM) tool providing the ideal <strong>"source of truth"</strong> to power network automation.
 
 </div>
 
@@ -72,11 +72,11 @@ A curated list of awesome resources related to NetBox!
 ## Deployment
 
 * [netbox-community/netbox-docker](https://github.com/netbox-community/netbox-docker) ⭐ 2,834 | 🐛 19 | 🌐 Python | 📅 2026-11-26 - Docker Image of NetBox.
-* [netbox-community/netbox-chart](https://github.com/netbox-community/netbox-chart) ⭐ 363 | 🐛 10 | 🌐 Mustache | 📅 2026-11-27 - Helm Chart for NetBox.
+* [netbox-community/netbox-chart](https://github.com/netbox-community/netbox-chart) ⭐ 363 | 🐛 10 | 🌐 Mustache | 📅 2026-11-29 - Helm Chart for NetBox.
 
 ## Utilities
 
-* [netbox-community/devicetype-library](https://github.com/netbox-community/devicetype-library) ⭐ 1,660 | 🐛 103 | 🌐 Python | 📅 2026-11-27 - A collection of community-sourced DeviceType definitions.
+* [netbox-community/devicetype-library](https://github.com/netbox-community/devicetype-library) ⭐ 1,661 | 🐛 136 | 🌐 Python | 📅 2026-11-28 - A collection of community-sourced DeviceType definitions.
 * [Solvik/netbox-agent](https://github.com/Solvik/netbox-agent) ⭐ 396 | 🐛 61 | 🌐 Python | 📅 2026-11-23 - Project aims to create hardware automatically into Netbox based on standard tools (dmidecode, lldpd, parsing /sys/, etc).
 * [minitriga/Netbox-Device-Type-Library-Import](https://github.com/minitriga/Netbox-Device-Type-Library-Import) ⭐ 394 | 🐛 56 | 🌐 Python | 📅 2025-03-11 - The library is intended to be your friend and help you import all the device-types defined within the the NetBox Device Type Library Repository.
 * [lopes/netbox-scanner](https://github.com/lopes/netbox-scanner) ⭐ 213 | 🐛 22 | 🌐 Python | 📅 2026-11-03 - A scanner util for NetBox.
@@ -98,7 +98,7 @@ A curated list of awesome resources related to NetBox!
 * [netbox-community/pynetbox](https://github.com/netbox-community/pynetbox) ⭐ 694 | 🐛 3 | 🌐 Python | 📅 2026-11-24 - Python API client library.
 * [netbox-community/go-netbox](https://github.com/netbox-community/go-netbox) ⭐ 227 | 🐛 12 | 🌐 Go | 📅 2025-05-09 - Go API client library.
 * [benclaussen/NetboxPS](https://github.com/benclaussen/NetboxPS) ⚠️ Archived - Powershell module for Netbox.
-* [ninech/netbox-client-ruby](https://github.com/ninech/netbox-client-ruby) ⭐ 27 | 🐛 9 | 🌐 Ruby | 📅 2026-07-08 - Ruby API client library (NetBox v2).
+* [ninech/netbox-client-ruby](https://github.com/ninech/netbox-client-ruby) ⭐ 27 | 🐛 8 | 🌐 Ruby | 📅 2026-07-08 - Ruby API client library (NetBox v2).
 * [timeforplanb123/anac](https://github.com/timeforplanb123/anac) ⭐ 15 | 🐛 1 | 🌐 Python | 📅 2022-06-19 - Python Async NetBox API Client, based on httpx and pydantic.
 * [hexa2k9/netbox-php](https://github.com/hexa2k9/netbox-php) ⭐ 3 | 🐛 0 | 🌐 PHP | 📅 2023-02-15 - PHP API client library.
 * [KashinYaS/NetBoxPowerShell](https://github.com/KashinYaS/NetBoxPowerShell) ⭐ 1 | 🐛 0 | 🌐 PowerShell | 📅 2022-07-14 - PowerShell wrapper to NetBox API.
@@ -128,7 +128,7 @@ A curated list of awesome resources related to NetBox!
 
 ### Community
 
-* [GitHub Discussions](https://github.com/netbox-community/netbox/discussions) ⭐ 21,963 | 🐛 275 | 🌐 Python | 📅 2026-11-27 - Discussion forum hosted by GitHub; ideal for Q\&A and other structured discussions.
+* [GitHub Discussions](https://github.com/netbox-community/netbox/discussions) ⭐ 21,972 | 🐛 280 | 🌐 Python | 📅 2026-11-29 - Discussion forum hosted by GitHub; ideal for Q\&A and other structured discussions.
 * [Slack](https://netdev.chat/) - Real-time chat hosted by the NetDev Community; best for unstructured discussion or just hanging out.
 
 ### Videos
@@ -145,4 +145,4 @@ A curated list of awesome resources related to NetBox!
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-28._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-29._
